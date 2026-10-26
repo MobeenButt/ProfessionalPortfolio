@@ -39,7 +39,11 @@ export default function Header() {
         }
         return false;
       });
+<<<<<<< HEAD
 
+=======
+      
+>>>>>>> a2f9d16404105031d7bf2add8ca28854ab498ec3
       if (currentSection) {
         setActiveSection(currentSection);
       }
@@ -49,6 +53,7 @@ export default function Header() {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
+<<<<<<< HEAD
   const headerClasses = `fixed w-full z-50 transition-all duration-500 ${scrolled
     ? "glass-header shadow-modern-lg py-4"
     : "bg-transparent py-6"
@@ -56,6 +61,16 @@ export default function Header() {
 
   return (
     <motion.header
+=======
+  const headerClasses = `fixed w-full z-50 transition-all duration-500 ${
+    scrolled 
+      ? "glass-effect shadow-elegant-lg py-3" 
+      : "bg-transparent py-6"
+  }`;
+
+  return (
+    <motion.header 
+>>>>>>> a2f9d16404105031d7bf2add8ca28854ab498ec3
       className={headerClasses}
       initial={{ y: -100 }}
       animate={{ y: 0 }}
@@ -63,12 +78,21 @@ export default function Header() {
     >
       <div className="container-custom flex justify-between items-center">
         <Link href="/">
+<<<<<<< HEAD
           <motion.a
             className="text-3xl font-black gradient-text-static transition-all duration-300"
             whileHover={{ scale: 1.05, y: -2 }}
             whileTap={{ scale: 0.95 }}
           >
             MB<span className="text-muted-foreground">.</span>
+=======
+          <motion.a 
+            className="text-2xl font-bold text-black hover:text-gray-700 transition-colors duration-200"
+            whileHover={{ scale: 1.05 }}
+            whileTap={{ scale: 0.95 }}
+          >
+            MB<span className="text-gray-600">.</span>
+>>>>>>> a2f9d16404105031d7bf2add8ca28854ab498ec3
           </motion.a>
         </Link>
 
@@ -79,7 +103,11 @@ export default function Header() {
               {navItems.map((item, index) => {
                 const isActive = activeSection === item.href.substring(1);
                 return (
+<<<<<<< HEAD
                   <motion.li
+=======
+                  <motion.li 
+>>>>>>> a2f9d16404105031d7bf2add8ca28854ab498ec3
                     key={item.href}
                     initial={{ opacity: 0, y: -20 }}
                     animate={{ opacity: 1, y: 0 }}
@@ -87,9 +115,28 @@ export default function Header() {
                   >
                     <a
                       href={item.href}
+<<<<<<< HEAD
                       className={`nav-link ${isActive ? "nav-link-active" : ""}`}
                     >
                       {item.label}
+=======
+                      className={`relative px-4 py-2 font-medium transition-all duration-200 rounded-lg ${
+                        isActive 
+                          ? "text-black bg-gray-100" 
+                          : "text-gray-600 hover:text-black hover:bg-gray-50"
+                      }`}
+                    >
+                      {item.label}
+                      {isActive && (
+                        <motion.div
+                          className="absolute bottom-0 left-1/2 w-1 h-1 bg-black rounded-full"
+                          layoutId="activeIndicator"
+                          initial={{ opacity: 0 }}
+                          animate={{ opacity: 1 }}
+                          style={{ x: "-50%" }}
+                        />
+                      )}
+>>>>>>> a2f9d16404105031d7bf2add8ca28854ab498ec3
                     </a>
                   </motion.li>
                 );
@@ -98,23 +145,36 @@ export default function Header() {
           </nav>
         )}
 
+<<<<<<< HEAD
         {/* Desktop Actions */}
         {!isMobile && (
           <motion.div
             className="flex items-center gap-4"
+=======
+        {/* CTA Button - Desktop */}
+        {!isMobile && (
+          <motion.div
+>>>>>>> a2f9d16404105031d7bf2add8ca28854ab498ec3
             initial={{ opacity: 0, x: 20 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.5, delay: 0.3 }}
           >
+<<<<<<< HEAD
             <ThemeToggle />
             <a href="#contact" className="btn-primary">
               Let's Talk
             </a>
+=======
+            <Button asChild className="btn-primary">
+              <a href="#contact">Let's Talk</a>
+            </Button>
+>>>>>>> a2f9d16404105031d7bf2add8ca28854ab498ec3
           </motion.div>
         )}
 
         {/* Mobile Navigation */}
         {isMobile && (
+<<<<<<< HEAD
           <div className="flex items-center gap-3">
             <ThemeToggle />
             <Sheet open={open} onOpenChange={setOpen}>
@@ -124,6 +184,15 @@ export default function Header() {
                   whileHover={{ scale: 1.05 }}
                   whileTap={{ scale: 0.95 }}
                 >
+=======
+          <Sheet open={open} onOpenChange={setOpen}>
+            <SheetTrigger asChild>
+              <Button 
+                variant="ghost" 
+                size="icon"
+                className="hover:bg-gray-100 transition-colors duration-200"
+              >
+>>>>>>> a2f9d16404105031d7bf2add8ca28854ab498ec3
                 <AnimatePresence mode="wait">
                   {open ? (
                     <motion.div
@@ -147,6 +216,7 @@ export default function Header() {
                     </motion.div>
                   )}
                 </AnimatePresence>
+<<<<<<< HEAD
                 </motion.button>
               </SheetTrigger>
               <SheetContent side="right" className="w-80 bg-card border-l border-border">
@@ -186,6 +256,44 @@ export default function Header() {
               </SheetContent>
             </Sheet>
           </div>
+=======
+              </Button>
+            </SheetTrigger>
+            <SheetContent side="right" className="w-80">
+              <div className="flex flex-col space-y-6 mt-8">
+                <div className="text-2xl font-bold text-black mb-4">
+                  Navigation
+                </div>
+                {navItems.map((item, index) => (
+                  <motion.a
+                    key={item.href}
+                    href={item.href}
+                    className="text-lg font-medium py-3 px-4 text-gray-700 hover:text-black hover:bg-gray-50 rounded-lg transition-all duration-200"
+                    onClick={() => setOpen(false)}
+                    initial={{ opacity: 0, x: 20 }}
+                    animate={{ opacity: 1, x: 0 }}
+                    transition={{ duration: 0.3, delay: index * 0.1 }}
+                    whileHover={{ x: 4 }}
+                  >
+                    {item.label}
+                  </motion.a>
+                ))}
+                <motion.div
+                  className="pt-4 border-t border-gray-200"
+                  initial={{ opacity: 0 }}
+                  animate={{ opacity: 1 }}
+                  transition={{ duration: 0.3, delay: 0.5 }}
+                >
+                  <Button asChild className="btn-primary w-full">
+                    <a href="#contact" onClick={() => setOpen(false)}>
+                      Let's Talk
+                    </a>
+                  </Button>
+                </motion.div>
+              </div>
+            </SheetContent>
+          </Sheet>
+>>>>>>> a2f9d16404105031d7bf2add8ca28854ab498ec3
         )}
       </div>
     </motion.header>

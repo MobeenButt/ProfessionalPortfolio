@@ -45,6 +45,7 @@ export default function Hero() {
   return (
     <section
       id="home"
+<<<<<<< HEAD
       className="min-h-screen flex items-center pt-16 bg-background relative overflow-hidden"
     >
       {/* Animated Background */}
@@ -55,6 +56,13 @@ export default function Hero() {
       <div className="absolute bottom-20 right-20 w-96 h-96 bg-gradient-to-r from-purple-500/20 to-pink-500/20 rounded-full blur-3xl floating-delayed"></div>
       <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-gradient-to-r from-blue-400/10 to-purple-400/10 rounded-full blur-3xl pulse-slow"></div>
 
+=======
+      className="min-h-screen flex items-center pt-16 bg-gradient-to-br from-white via-gray-50 to-white relative overflow-hidden"
+    >
+      {/* Background Pattern */}
+      <div className="absolute inset-0 bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-[size:24px_24px]"></div>
+      
+>>>>>>> a2f9d16404105031d7bf2add8ca28854ab498ec3
       <div className="container-custom section-padding relative z-10">
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
           <motion.div
@@ -63,6 +71,7 @@ export default function Hero() {
             initial="hidden"
             animate="visible"
           >
+<<<<<<< HEAD
             <motion.div variants={itemVariants} className="space-y-8">
               <motion.div
                 className="status-available"
@@ -176,17 +185,85 @@ export default function Hero() {
               >
                 Connect
               </motion.span>
+=======
+            <motion.div variants={itemVariants} className="space-y-4">
+              <motion.span
+                className="inline-block px-4 py-2 bg-black text-white text-sm font-medium rounded-full"
+                whileHover={{ scale: 1.05 }}
+                transition={{ type: "spring", stiffness: 400, damping: 10 }}
+              >
+                👋 Hello, I'm
+              </motion.span>
+              <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight">
+                <span className="text-gradient">Mobeen</span>
+                <br />
+                <span className="text-black">Butt</span>
+              </h1>
+            </motion.div>
+
+            <motion.div variants={itemVariants} className="space-y-4">
+              <h2 className="text-2xl md:text-3xl font-semibold text-gray-700">
+                Software Developer
+              </h2>
+              <div className="professional-border">
+                <p className="text-lg text-gray-600 leading-relaxed max-w-xl">
+                  I craft exceptional digital experiences with clean code and modern technologies. 
+                  Passionate about building scalable applications that make a difference.
+                </p>
+              </div>
+            </motion.div>
+
+            <motion.div
+              variants={itemVariants}
+              className="flex flex-col sm:flex-row gap-4"
+            >
+              <Button 
+                asChild 
+                size="lg" 
+                className="btn-primary group"
+              >
+                <a href="#projects" className="flex items-center gap-2">
+                  View My Work
+                  <ArrowRight className="h-4 w-4 group-hover:translate-x-1 transition-transform" />
+                </a>
+              </Button>
+              <Button 
+                variant="outline" 
+                asChild 
+                size="lg" 
+                className="btn-secondary group"
+              >
+                <a href="#contact" className="flex items-center gap-2">
+                  <Download className="h-4 w-4 group-hover:scale-110 transition-transform" />
+                  Download CV
+                </a>
+              </Button>
+            </motion.div>
+
+            <motion.div
+              variants={itemVariants}
+              className="flex items-center gap-6 pt-4"
+            >
+              <span className="text-sm font-medium text-gray-500 uppercase tracking-wider">
+                Connect
+              </span>
+>>>>>>> a2f9d16404105031d7bf2add8ca28854ab498ec3
               <div className="flex gap-4">
                 {[
                   { href: "https://github.com/MobeenButt", icon: Github, label: "GitHub" },
                   { href: "https://linkedin.com", icon: Linkedin, label: "LinkedIn" },
                   { href: "https://twitter.com", icon: Twitter, label: "Twitter" },
+<<<<<<< HEAD
                 ].map(({ href, icon: Icon, label }, index) => (
+=======
+                ].map(({ href, icon: Icon, label }) => (
+>>>>>>> a2f9d16404105031d7bf2add8ca28854ab498ec3
                   <motion.a
                     key={label}
                     href={href}
                     target="_blank"
                     rel="noopener noreferrer"
+<<<<<<< HEAD
                     className="p-4 glass-card rounded-xl hover-lift hover-glow group relative overflow-hidden"
                     whileHover={{ y: -4, scale: 1.05 }}
                     whileTap={{ scale: 0.95 }}
@@ -196,6 +273,14 @@ export default function Hero() {
                     aria-label={label}
                   >
                     <Icon className="h-6 w-6 text-foreground group-hover:text-primary transition-colors duration-300 relative z-10" />
+=======
+                    className="p-3 bg-white border border-gray-200 rounded-lg hover:bg-black hover:text-white hover:border-black transition-all duration-200 shadow-elegant hover:shadow-elegant-lg"
+                    whileHover={{ y: -2 }}
+                    whileTap={{ scale: 0.95 }}
+                    aria-label={label}
+                  >
+                    <Icon className="h-5 w-5" />
+>>>>>>> a2f9d16404105031d7bf2add8ca28854ab498ec3
                   </motion.a>
                 ))}
               </div>
@@ -208,6 +293,7 @@ export default function Hero() {
             initial="hidden"
             animate="visible"
           >
+<<<<<<< HEAD
             <div className="relative floating">
               {/* Animated Gradient Rings */}
               <div className="absolute -inset-8 rounded-full bg-gradient-to-r from-blue-500/20 via-purple-500/20 to-pink-500/20 blur-2xl animate-pulse"></div>
@@ -291,6 +377,40 @@ export default function Hero() {
                   <div className="flex items-center gap-2">
                     <div className="w-2 h-2 bg-green-400 rounded-full animate-pulse"></div>
                     <span>console.log("Hello World!")</span>
+=======
+            <div className="relative">
+              {/* Decorative elements */}
+              <div className="absolute -top-4 -left-4 w-24 h-24 bg-black rounded-full opacity-10"></div>
+              <div className="absolute -bottom-6 -right-6 w-32 h-32 bg-gray-200 rounded-full opacity-50"></div>
+              
+              {/* Main image container */}
+              <div className="relative">
+                <div className="absolute -inset-1 bg-gradient-to-r from-black via-gray-600 to-black rounded-2xl blur-sm opacity-30"></div>
+                {isLoading ? (
+                  <Skeleton className="relative w-80 h-80 lg:w-96 lg:h-96 rounded-2xl" />
+                ) : (
+                  <motion.img
+                    src={`${githubUser?.avatar_url || "https://github.com/MobeenButt.png"}?s=400`}
+                    alt="Mobeen Butt - Software Developer"
+                    className="relative w-80 h-80 lg:w-96 lg:h-96 object-cover rounded-2xl border-4 border-white shadow-elegant-lg"
+                    whileHover={{ scale: 1.02 }}
+                    transition={{ type: "spring", stiffness: 300, damping: 20 }}
+                    loading="eager"
+                    fetchPriority="high"
+                  />
+                )}
+                
+                {/* Floating badge */}
+                <motion.div
+                  className="absolute -bottom-4 -left-4 bg-black text-white px-4 py-2 rounded-lg shadow-elegant-lg"
+                  initial={{ opacity: 0, y: 20 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ delay: 1, duration: 0.5 }}
+                >
+                  <div className="flex items-center gap-2">
+                    <div className="w-2 h-2 bg-green-400 rounded-full animate-pulse"></div>
+                    <span className="text-sm font-medium">Available for work</span>
+>>>>>>> a2f9d16404105031d7bf2add8ca28854ab498ec3
                   </div>
                 </motion.div>
               </div>

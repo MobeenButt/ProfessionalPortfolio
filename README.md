@@ -129,6 +129,7 @@ Update the following files to customize with your information:
 - `GET /api/github/stats` - Fetch GitHub statistics
 - `POST /api/contact` - Submit contact form
 
+<<<<<<< HEAD
 ## 🚀 GitHub Pages Deployment (Web Interface Only)
 
 This project is configured for automatic deployment to GitHub Pages using GitHub Actions. **No bash scripts or local tools required!**
@@ -182,11 +183,22 @@ Your site will be available at: `https://yourusername.github.io/portfolio`
    ```
 
 ### Vercel
+=======
+## 🚀 Deployment
+
+The application can be deployed to any platform that supports Node.js:
+
+### Vercel/Netlify
+>>>>>>> a2f9d16404105031d7bf2add8ca28854ab498ec3
 1. Connect your repository
 2. Set build command: `npm run build`
 3. Set output directory: `dist`
 
+<<<<<<< HEAD
 ### Railway/Heroku (Full-stack)
+=======
+### Railway/Heroku
+>>>>>>> a2f9d16404105031d7bf2add8ca28854ab498ec3
 1. Connect your repository
 2. Set start command: `npm start`
 3. Configure environment variables

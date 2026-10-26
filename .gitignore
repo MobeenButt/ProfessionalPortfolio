@@ -7,6 +7,7 @@ vite.config.ts.*
 .env
 .env.local
 .env.production
+<<<<<<< HEAD
 .env.development
 .vercel
 .env.example
@@ -24,3 +25,6 @@ package-lock.json
 package.json
 package-lock.json
 .gitignore
+=======
+.env.development
+>>>>>>> a2f9d16404105031d7bf2add8ca28854ab498ec3

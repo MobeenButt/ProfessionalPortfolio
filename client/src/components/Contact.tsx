@@ -79,6 +79,7 @@ export default function Contact() {
   }
 
   return (
+<<<<<<< HEAD
     <section id="contact" className="section-padding bg-muted/30 relative overflow-hidden">
       {/* Background Elements */}
       <div className="absolute inset-0">
@@ -89,11 +90,18 @@ export default function Contact() {
       <div className="container-custom relative z-10">
         <motion.div
           className="text-center mb-24"
+=======
+    <section id="contact" className="section-padding bg-white">
+      <div className="container-custom">
+        <motion.div
+          className="text-center mb-20"
+>>>>>>> a2f9d16404105031d7bf2add8ca28854ab498ec3
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
         >
+<<<<<<< HEAD
           <motion.h2 
             className="heading-xl gradient-text mb-8"
             initial={{ opacity: 0, scale: 0.9 }}
@@ -119,6 +127,13 @@ export default function Contact() {
           >
             Ready to bring your ideas to life? Let's start a conversation about your next project.
           </motion.p>
+=======
+          <h2 className="text-4xl md:text-5xl font-bold text-gradient mb-6">Get In Touch</h2>
+          <div className="w-24 h-1 bg-black mx-auto mb-6"></div>
+          <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+            Ready to bring your ideas to life? Let's start a conversation about your next project.
+          </p>
+>>>>>>> a2f9d16404105031d7bf2add8ca28854ab498ec3
         </motion.div>
 
         <div className="grid lg:grid-cols-2 gap-16 lg:gap-20">
@@ -128,7 +143,11 @@ export default function Contact() {
             viewport={{ once: true }}
             transition={{ duration: 0.6, delay: 0.2 }}
           >
+<<<<<<< HEAD
             <div className="card-glass p-8 h-full hover-lift">
+=======
+            <div className="card-professional p-8 h-full">
+>>>>>>> a2f9d16404105031d7bf2add8ca28854ab498ec3
               <Form {...form}>
                 <form
                   onSubmit={form.handleSubmit(onSubmit)}
@@ -226,8 +245,13 @@ export default function Contact() {
             viewport={{ once: true }}
             transition={{ duration: 0.6, delay: 0.4 }}
           >
+<<<<<<< HEAD
             <div className="card-glass p-8 h-full hover-lift">
               <h3 className="heading-md gradient-text-static mb-8">Let's Connect</h3>
+=======
+            <div className="card-professional p-8 h-full">
+              <h3 className="text-2xl font-bold text-black mb-8">Let's Connect</h3>
+>>>>>>> a2f9d16404105031d7bf2add8ca28854ab498ec3
 
               <div className="space-y-8">
                 {[
